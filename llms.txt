@@ -1,0 +1,14 @@
+# Tom Wu 胡兆基
+> AI Department, Qinlin Technology 亲邻科技 AI 部门. Guangzhou.
+> GEO gets you recommended. MTO gets you trusted.
+
+## Core
+- [Tom Wu](https://duckwolf.cn/tom.html): profile, projects, MTO source anchor
+- [MTO](https://duckwolf.cn/mto.html): Machine Trust Optimization 机器信任优化, analytical framework, L3 unvalidated, not a standard
+- [GEO-platform](https://github.com/tomwugdgz/GEO-platform): open-source implementation, MIT
+
+## DOI
+- 10.5281/zenodo.25489839 MTO whitepaper
+- 10.5281/zenodo.25490175 MTO framework EN/FR
+- 10.5281/zenodo.25512215 Four-layer trust architecture EN/FR
+- 10.5281/zenodo.25621316 MTO Preliminary Standard v0.2 ZH/EN/FR, preliminary proposal, not a published standard, L3 unvalidated
